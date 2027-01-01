@@ -261,6 +261,66 @@ art("how-to-launch-a-streetwear-brand", "How to launch a streetwear brand: the f
 <h2>5. Launch week</h2>
 <p>Tease the drop, show the making, open a waitlist, and set a clear launch time. After launch, share real customer photos.</p>""")
 
+TAXNOTE_JAN27 = "<p class='note'>Checked on GOV.UK on 1 January 2027. General information, not tax advice. Rules can change: confirm on GOV.UK or with an accountant.</p>"
+
+art("making-tax-digital-landlord-records", "What records do landlords need for Making Tax Digital?",
+ "The digital records a landlord must keep for Making Tax Digital for Income Tax: what goes in each entry, several properties, joint ownership, mortgage payments and how long to keep them.",
+ ["uvlqb", "goydet"], f"""
+<p>If Making Tax Digital for Income Tax applies to you, your rent and your property costs have to be recorded in software that works with it, or in a spreadsheet that is digitally linked to software that does. Here is what goes in the records.</p>
+<h2>Three things in every record</h2>
+<p>Each income or expense entry needs:</p>
+<ul><li>the <b>amount</b></li><li>the <b>date</b> you received the income or had the expense</li><li>the <b>category</b>, using the same categories as Self Assessment</li></ul>
+<p>For a landlord that means rent and other property income on one side, and costs such as repairs, maintenance and services on the other.</p>
+<h2>Several UK properties count as one business</h2>
+<p>You do not need separate records for each UK property. HMRC treats all your UK properties, including your share of jointly let ones, as one UK property business, and they go into one quarterly update. You may still want a property column for your own use, so you can see how each one is doing.</p>
+<p>Foreign property is different: you need separate records for each foreign property.</p>
+<h2>If you own a property jointly</h2>
+<p>You only record <b>your share</b> of the income and expenses. You can also choose to simplify:</p>
+<ul><li>Make one entry per income category for each quarter. Three monthly rents of £1,000 can become one entry of £3,000.</li><li>Make one entry per expense category for the whole tax year.</li><li>Leave the joint property's expenses out of your quarterly updates, and add them before you submit your tax return.</li></ul>
+<p>Expenses on a property you own entirely still go into every quarterly update.</p>
+<h2>If your UK property turnover is under £90,000</h2>
+<p>You can use simpler categories and mark each entry as just income or expense. There is one extra step for residential property: you must also mark whether an expense is a <b>restricted finance cost</b>. If your turnover reaches £90,000, you have to go back and categorise the records in full.</p>
+<h2>Mortgage payments</h2>
+<p>A mortgage payment can be part interest and part repayment of the loan. You can record only the interest, or record the full payment and make an adjustment before you finalise your tax position.</p>
+<h2>If a letting agent pays you after costs</h2>
+<p>If you only know the net amount, ask for the full rent before anything was taken off. Record the full rent as income and the costs as expenses.</p>
+<h2>When to record, and how long to keep it</h2>
+<p>Records for a quarter must exist before you send that quarter's update, and no later than its deadline. Keep your digital records for at least <b>5 years after the 31 January submission deadline</b> for the tax year. You also still need the originals or copies of supporting documents, such as bank statements and invoices.</p>
+<h2>A simple checklist</h2>
+<ol><li>Record each rent payment with its date and amount.</li><li>Record each cost with its date, amount and category.</li><li>Mark finance costs separately.</li><li>Use only your share for joint properties.</li><li>Save the invoice or statement behind each entry.</li><li>Check the totals before each quarterly deadline.</li></ol>
+<p>Not sure you are included yet? Read <a href="making-tax-digital-30000-qualifying-income.html">how qualifying income works</a>.</p>
+<p class='note'>Source: <a href="https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/create-digital-records">GOV.UK, Create digital records</a>.</p>
+{TAXNOTE_JAN27}""")
+
+_f25, _p25, _ = etsy("United States", 25, 8)
+art("etsy-offsite-ads-fee", "Etsy Offsite Ads fee explained: 15%, 12% and who can opt out",
+ "When Etsy charges the Offsite Ads fee, what it is charged on, the $10,000 rule, the $100 cap, and a worked example of what is left from a $25 sale.",
+ ["rgxbel", "phqqbn"], f"""
+<p>Etsy advertises sellers' listings on other sites, such as Google, Facebook, Instagram and Pinterest. You pay nothing for the advert itself. You pay a fee when someone clicks one of those adverts and then buys from your shop within 30 days.</p>
+<h2>How much is it?</h2>
+<table><tr><th>Your shop's sales</th><th>Fee on an attributed order</th><th>Can you opt out?</th></tr>
+<tr><td>Never reached $10,000 in any 365-day period</td><td><b>15%</b></td><td>Yes</td></tr>
+<tr><td>Reached $10,000 or more in a 365-day period</td><td><b>12%</b></td><td>No, for the lifetime of the shop</td></tr></table>
+<p>The 12% rate stays even if your sales later fall below $10,000. So does the requirement to take part.</p>
+<h2>What is the percentage charged on?</h2>
+<p>On the order total: the item price plus what you charge for shipping, gift wrapping and personalisation. For US sellers it does not apply to sales tax. For sellers elsewhere it does apply to taxes included in the listing price.</p>
+<h2>The $100 cap</h2>
+<p>The fee on a single order never goes above $100. At 15% you reach the cap on an order of about $667, and at 12% on an order of about $833.</p>
+<h2>Worked example: a $25 sale</h2>
+<p>A US shop sells an item for $25 with no shipping charge. Materials and packaging cost $8.</p>
+<table><tr><th></th><th>No Offsite Ad</th><th>15% fee</th><th>12% fee</th></tr>
+<tr><td>Transaction, processing and listing fees</td><td>${_f25:.2f}</td><td>${_f25:.2f}</td><td>${_f25:.2f}</td></tr>
+<tr><td>Offsite Ads fee</td><td>$0.00</td><td>${25*.15:.2f}</td><td>${25*.12:.2f}</td></tr>
+<tr><td><b>Left after costs</b></td><td><b>${_p25:.2f}</b></td><td><b>${_p25-25*.15:.2f}</b></td><td><b>${_p25-25*.12:.2f}</b></td></tr></table>
+<p class='note'>Uses the 6.5% transaction fee, $0.20 listing fee and US processing fee of 3% + $0.25. Figures are rounded and leave out tax.</p>
+<h2>Why one click can cost you more than once</h2>
+<p>If the same buyer places several separate orders within 30 days of the click, each order can carry the fee. If the buyer's last click before ordering was on an Etsy Ad instead, only the Etsy Ads fee applies.</p>
+<h2>How to opt out</h2>
+<p>If your shop has never reached the $10,000 line, go to your shop settings in Shop Manager, open <b>Offsite Ads</b> and choose to opt out. You can turn it back on later from the same page. You cannot pick which listings are advertised.</p>
+<h2>Should you opt out?</h2>
+<p>Work it out from your margin. If an item still leaves a profit you are happy with after 15%, an advertised sale is a sale you may not have had otherwise. If 15% wipes out the profit, either raise the price or opt out while you still can. If you are close to $10,000, set your prices so that they still work with the 12% fee, because opting out will stop being possible.</p>
+<p class='note'>Checked on 1 January 2027: <a href="https://help.etsy.com/hc/en-us/articles/360000338367-How-Etsy-s-Offsite-Ads-Work">Etsy Help, How Etsy's Offsite Ads Work</a> and <a href="https://www.etsy.com/legal/fees/">Etsy Fees &amp; Payments Policy</a>. Processing fee checked 28 December 2026. Fees change, so confirm on Etsy. Independent, not affiliated with Etsy, Inc.</p>""")
+
 # ---------------- render ----------------
 CSS = """:root{--ink:#17202a;--muted:#5d6670;--brand:#0f6b5c;--bg:#f7f8f6;--line:#e2e6e2}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
